@@ -10,7 +10,7 @@
 
 # Usage
 
-S. **PKSim-DataBase/images/CreateDBDocuPics.bat** in this repository for examples of how to create full/partial database schema.
+S. **[PKSim-DataBase/images/CreateDBDocuPics.bat](https://github.com/Open-Systems-Pharmacology/developer-docs/blob/main/PKSim-DataBase/images/CreateDBDocuPics.bat)** in this repository for examples of how to create full/partial database schema.
 
 Remarks: 
 * It seems that SchemaCrawler modifies the database when creating schema diagrams. So it is advisable to either create a copy of the database before calling the SchemaCrawler. Or make sure that the database does not contain uncommitted changes and revert the changes after the execution of SchemaCrawler.
